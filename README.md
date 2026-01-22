@@ -1,6 +1,6 @@
-# Sankabinis
+# The Clutch
 
-Sankabinis is a competitive matchmaking platform for car enthusiasts. It allows users to register their vehicles, find nearby opponents using real-world distance data, and climb a global leaderboard through a custom-built ranking system.
+The Clutch is a competitive matchmaking platform for car enthusiasts. It allows users to register their vehicles, find nearby opponents using real-world distance data, and climb a global leaderboard through a custom-built ranking system.
 
 ## Key Features
 
